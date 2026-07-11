@@ -1,0 +1,17 @@
+{
+  "name": "modernx-boxing-bot",
+  "version": "1.0.0",
+  "description": "ModernX Boxing Telegram CRM & customer-service bot (Railway host, Google Sheet database)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "telegraf": "^4.16.3"
+  }
+}
